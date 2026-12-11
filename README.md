@@ -6,8 +6,8 @@
 
 A tiny program that writes the Moon's one-line review of Earth —
 four billion years spent braking Earth's spin and stretching its
-days, repaid with complaints that there is never enough time —
-to `/output/entry.txt`.
+days, repaid with complaints of no time; would not orbit again,
+2/5 — to `/output/entry.txt`.
 
 ## Run it
 

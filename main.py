@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "For four billion years I've braked your spin, stretching "
-    "six-hour days into twenty-four — and you still say there's "
-    "never enough time."
+    "Four billion years I braked your spin, stretching six-hour "
+    "days to twenty-four — and you still say no time. Would not "
+    "orbit again. 2/5."
 )
 
 
